@@ -1,0 +1,36 @@
+# Python
+backend/venv/
+backend/__pycache__/
+backend/app/__pycache__/
+backend/app/**/__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Database
+backend/facetrack.db
+
+# Uploads (user-uploaded student photos)
+backend/uploads/
+
+# Logs
+logs/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Environment
+.env
+.env.local
+*.env
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
